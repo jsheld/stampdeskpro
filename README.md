@@ -1,0 +1,70 @@
+<img src="images/icon.png" alt="" width="80">
+
+# StampDesk
+
+**Turn photos of your stamps into eBay and Shopify listings.**
+
+StampDesk is a Windows program for stamp sellers, by Held Boys Philatelics. Add your photos, and it crops them, helps you identify each stamp, writes the title and publishes the listing when you say so.
+
+### [⬇ Download StampDesk for Windows](https://github.com/jsheld/stampdeskpro/releases/latest/download/StampDesk-Setup.exe)
+
+Free trial with 100 published listings. Windows 10 or 11, 64-bit. About 47 MB.
+
+![Eight stamps checked and ready to publish on eBay](images/3-publish.png)
+
+## What it does
+
+- **Crops and straightens** many photos at once. Your original photos are never changed.
+- **Helps identify stamps** from their words and picture, or by Scott number. You confirm each match.
+- **Writes the listing**: title, description, lot number and item details, ready for you to review.
+- **Edits many listings together** when you have several of the same stamp.
+- **Helps you compare sold prices** before you set your own.
+- **Checks, then publishes** one listing or a whole batch to eBay or your Shopify store.
+- **Backs up your listings** so you can search them and list them again.
+- **Light and dark mode.**
+
+HipStamp is coming soon.
+
+| Crop | Details |
+| --- | --- |
+| ![A plate block being cropped from a photo](images/1-crop.png) | ![The stamp's Scott number, title and price](images/2-details.png) |
+| **History** | **Backups** |
+| ![A list of published stamps](images/4-history.png) | ![A list of saved listing backups](images/5-backups.png) |
+
+## Before you can publish
+
+You can crop photos and write listings right away. To publish, you first connect your own seller accounts. Help in StampDesk (press F1) shows each step.
+
+- **eBay:** you need a free eBay developer account, which is separate from your seller account. eBay says approval takes about one business day. You will also need the address of a web page with your own privacy policy.
+- **Shopify:** you need a Shopify store and permission to create an app for it.
+
+Marketplace fees are separate from StampDesk.
+
+## Install
+
+1. [Download StampDesk-Setup.exe](https://github.com/jsheld/stampdeskpro/releases/latest/download/StampDesk-Setup.exe) and open it.
+2. Windows may say **“Windows protected your PC”** because the file is not digitally signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+3. Click **Install**. You do not need an administrator password.
+
+To update, download and open the newest setup file. Your drafts, history, settings and backups are kept.
+
+## Price
+
+The trial includes every feature and 100 published listings. After that, publishing stops until you get a license. Everything else keeps working.
+
+**StampDesk PRO is $5.99 once**, for life, with no listing limit and every upgrade included. To buy it, open **About** in StampDesk and choose **Buy a license with PayPal**. Held Boys Philatelics then emails your license to the address on your PayPal payment. A person sends each one, so it is not instant.
+
+## Your data
+
+- Your drafts, history and backups stay on your computer.
+- Logins are encrypted by Windows for your account.
+- Listing photos go to eBay or your Shopify store when you check or publish.
+- To identify a stamp, StampDesk sends search words or a Scott number to Mystic Stamp Company’s catalogue. It does not send your photo.
+
+## Questions
+
+Press **F1** in StampDesk for the full guide, or [report a problem here](https://github.com/jsheld/stampdeskpro/issues). Issues are public, so never post passwords, keys or your license.
+
+---
+
+© 2026 Held Boys Philatelics. StampDesk is not made or endorsed by eBay, Shopify, HipStamp, PayPal or Mystic Stamp Company. Their names and logos belong to them.
