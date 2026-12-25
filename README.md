@@ -46,7 +46,7 @@ Marketplace fees are separate from StampDesk.
 2. Windows may say **“Windows protected your PC”** because the file is not digitally signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 3. Click **Install**. You do not need an administrator password.
 
-To update, download and open the newest setup file. Your drafts, history, settings and backups are kept.
+From version 2026.12.3, StampDesk tells you when a newer version is ready. To update, close StampDesk, then download and open the newest setup file. Your drafts, history, settings and backups are kept.
 
 ## Price
 
@@ -60,6 +60,7 @@ The trial includes every feature and 100 published listings. After that, publish
 - Logins are encrypted by Windows for your account.
 - Listing photos go to eBay or your Shopify store when you check or publish.
 - To identify a stamp, StampDesk sends search words or a Scott number to Mystic Stamp Company’s catalogue. It does not send your photo.
+- Once a day StampDesk asks GitHub for its latest version number. Nothing about you or your stamps is sent, and you can turn this off under About.
 
 ## Questions
 
