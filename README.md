@@ -8,28 +8,37 @@ StampDesk is a Windows program for stamp sellers, by Held Boys Philatelics. Add 
 
 ### [⬇ Download StampDesk for Windows](https://github.com/jsheld/stampdeskpro/releases/latest/download/StampDesk-Setup.exe)
 
-Free trial with 100 published listings. Windows 10 or 11, 64-bit. About 47 MB.
+Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 
 ![Eight stamps checked and ready to publish on eBay](images/3-publish.png)
 
 ## What it does
 
 - **Crops and straightens** many photos at once. Your original photos are never changed.
-- **Helps identify stamps** from their words and picture, or by Scott number. You confirm each match.
+- **Identifies stamps for you** from their words and picture. If it cannot, you find the stamp by Scott number or name. You confirm each match.
 - **Writes the listing**: title, description, lot number and item details, ready for you to review.
 - **Edits many listings together** when you have several of the same stamp.
 - **Helps you compare sold prices** before you set your own.
 - **Checks, then publishes** one listing or a whole batch to eBay or your Shopify store.
+- **Changes prices, titles and photos** of listings that are already for sale.
+- **Shows your sales** by month and day, with fees and what is left, and prints a packing list.
+- **Tells you** when something sells, ends or is listed.
 - **Backs up your listings** so you can search them and list them again.
 - **Light and dark mode.**
 
-HipStamp is coming soon.
+You can also connect a HipStamp store. You need an API key from HipStamp.
 
 | Crop | Details |
 | --- | --- |
 | ![A plate block being cropped from a photo](images/1-crop.png) | ![The stamp's Scott number, title and price](images/2-details.png) |
-| **History** | **Backups** |
-| ![A list of published stamps](images/4-history.png) | ![A list of saved listing backups](images/5-backups.png) |
+| **My stamps** | **Sales** |
+| ![Every stamp, with where it is for sale](images/4-my-stamps.png) | ![Sales by month, with fees and what is left](images/5-sales.png) |
+| **Prices** | **Activity** |
+| ![Every stamp for sale, with its price on each marketplace](images/6-prices.png) | ![What was listed and ended each day](images/7-activity.png) |
+| **Notifications** | **Dark mode** |
+| ![Notifications of what sold and what was listed](images/8-notifications.png) | ![Cropping a photo in dark mode](images/9-dark-mode.png) |
+
+The stamps in these pictures are sample listings.
 
 ## Before you can publish
 
@@ -50,9 +59,9 @@ From version 2026.12.3, StampDesk tells you when a newer version is ready. To up
 
 ## Price
 
-The trial includes every feature and 100 published listings. After that, publishing stops until you get a license. Everything else keeps working.
+The trial includes every feature for 7 days, starting the first time you open StampDesk. After that, publishing stops until you get a license. Everything else keeps working.
 
-**StampDesk PRO is $5.99 once**, for life, with no listing limit and every upgrade included. To buy it, open **About** in StampDesk and choose **Buy a license with PayPal**. Held Boys Philatelics then emails your license to the address on your PayPal payment. A person sends each one, so it is not instant.
+**StampDesk PRO is $9.99 once**, for life, with every upgrade included. To buy it, open **About** in StampDesk and choose **Buy a license with PayPal**. Held Boys Philatelics then emails your license to the address on your PayPal payment. A person sends each one, so it is not instant.
 
 ## Your data
 
