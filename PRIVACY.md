@@ -4,21 +4,38 @@ Last changed: December 26, 2026. StampDesk is made by Held Boys Philatelics.
 
 **StampDesk has no account of its own, no advertising and no usage tracking.** Your photos, drafts, sales records, history and backups are kept on your computer. We never receive them.
 
-## What StampDesk sends, and to whom
+## Marketplaces you connect
 
-- **Marketplaces you connect: eBay, Shopify and HipStamp.** When you check, publish or change a listing, StampDesk sends its photos and details there. It also reads your own listings and orders so it can show what is for sale and what sold. Each marketplace has its own privacy policy. Photos for HipStamp listings are stored in your own Shopify store.
-- **Mystic Stamp Company’s catalogue.** To identify a stamp, StampDesk sends search words or a Scott number. It does not send your photo.
-- **GitHub.** The version from our download page asks once a day for the latest version number. Nothing about you or your stamps is sent, and you can turn this off.
+StampDesk talks to a marketplace only after you connect it. When you check, publish or change a listing, its photos and details go straight from your computer to that marketplace.
+
+| | eBay | Shop (Shopify) |
+|---|---|---|
+| **How you connect** | You sign in on eBay’s own page. StampDesk never sees your eBay password. You also enter the keys of your own eBay developer account. | You create an app in your own Shopify account, then enter its Client ID and Client secret. StampDesk never asks for your Shopify password. |
+| **What StampDesk reads** | Your listings, selling policies and orders. | Your store’s name, currency, locations, sales channels, products and stock. It does not ask Shopify for permission to read your orders or customers. |
+| **What it sends** | Listings, photos, price changes, and offers to buyers that you choose to send. | Products, photos, prices and stock. |
+| **What it keeps secret** | Your Cert ID and the sign-in keys eBay gives StampDesk. | Your Client secret. The temporary access key Shopify gives StampDesk is not saved. |
+
+The secrets in the last row are encrypted by Windows for your Windows account. They stay on your computer, and each is sent only to the marketplace it belongs to. Your eBay App ID, Dev ID and redirect name, your Shopify Client ID and your store address are saved without encryption, because they are not secret.
+
+Each marketplace handles what it receives under its own privacy policy: [eBay](https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260) and [Shopify](https://www.shopify.com/legal/privacy).
+
+HipStamp is coming soon. StampDesk does not connect to it yet, and this policy will be updated before it does.
+
+## Other services
+
+- **Mystic Stamp Company’s catalogue, and Searchspring, the company that runs its search.** To identify a stamp, StampDesk sends search words or a Scott number. The words are read from your photo on your computer. The photo itself is not sent.
+- **GitHub.** The version from our download page asks once a day for the latest version number. Nothing about you or your stamps is sent, and you can turn this off. The Microsoft Store version does not do this.
+- **PayPal**, only if you buy a license. See below.
 
 These services can see your internet address, as any website can.
 
-## Sign-ins
+## Your buyers
 
-You sign in to eBay on eBay’s own page, so StampDesk never sees your eBay password. The keys that marketplaces give you are encrypted by Windows for your Windows account, and stay on your computer.
+eBay’s answers about your orders include buyers’ names and addresses. StampDesk uses only the name, to show it on the packing list, and does not save either. It saves what sold, when, the price, the fees and the order number.
 
-## Buyers
+## What is kept on your computer
 
-Order details that StampDesk keeps do not include buyers’ names. A packing list can show the name while StampDesk is open, but it is not saved.
+Drafts, crops, listing history, sales, notifications, backups with their photos, your settings and your license. To help find problems, StampDesk also keeps a limited log of its listing requests to eBay. Sign-in keys are left out of it, and it is never sent to us.
 
 ## Buying a license
 
@@ -26,8 +43,9 @@ You pay on PayPal’s website. StampDesk never sees your card or bank details. P
 
 ## Your choices
 
-- Disconnect a marketplace in Settings at any time.
-- Delete your drafts, backups and history by deleting StampDesk’s data folder. Removing StampDesk leaves them, so that you do not lose your work by accident.
+- **Disconnect a marketplace:** open it in Settings and choose **Disconnect**. The saved login is deleted from your computer.
+- **To stop access completely:** remove StampDesk’s access in your eBay account settings, or uninstall the app you made in Shopify.
+- **Your files:** removing StampDesk leaves your drafts, history and backups, so that you do not lose your work by accident. To delete them, delete StampDesk’s data and backup folders.
 
 ## Questions
 

@@ -26,7 +26,7 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 - **Backs up your listings** so you can search them and list them again.
 - **Light and dark mode.**
 
-You can also connect a HipStamp store. You need an API key from HipStamp.
+Selling on HipStamp is coming soon.
 
 | Crop | Details |
 | --- | --- |
