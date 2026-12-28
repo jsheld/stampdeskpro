@@ -22,7 +22,9 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 - **Checks, then publishes** one listing or a whole batch to eBay or your Shopify store.
 - **Changes prices, titles and photos** of listings that are already for sale.
 - **Shows your sales** by month and day, with fees and what is left, and prints a packing list.
-- **Tells you** when something sells, ends or is listed.
+- **Tells you** when something sells, ends or is listed, or an eBay buyer writes to you.
+- **Shows how your store does** on Google and Bing, if you connect them.
+- **Backgrounds** for your main photo, and a watermark for the copy you keep.
 - **Backs up your listings** so you can search them and list them again.
 - **Light and dark mode.**
 
@@ -69,6 +71,7 @@ The trial includes every feature for 7 days, starting the first time you open St
 - Logins are encrypted by Windows for your account.
 - Listing photos go to eBay or your Shopify store when you check or publish.
 - To identify a stamp, StampDesk sends search words or a Scott number to Mystic Stamp Company’s catalogue. It does not send your photo.
+- Google and Bing are contacted only if you connect them on the Marketing page. More in the [privacy policy](PRIVACY.md).
 - Once a day StampDesk asks GitHub for its latest version number. Nothing about you or your stamps is sent, and you can turn this off under About.
 
 ## Questions
