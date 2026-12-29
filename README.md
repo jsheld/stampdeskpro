@@ -21,12 +21,14 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 - **Helps you compare sold prices** before you set your own.
 - **Checks, then publishes** one listing or a whole batch to eBay or your Shopify store.
 - **Changes prices, titles and photos** of listings that are already for sale.
-- **Shows your sales** by month and day, with fees and what is left, and prints a packing list.
+- **Shows your sales** by month and day, with fees and your net profit, and what sells best.
+- **Shows how often your eBay listings were seen** and opened, and where people came from.
 - **Tells you** when something sells, ends or is listed, or an eBay buyer writes to you.
 - **Shows how your store does** on Google and Bing, if you connect them.
 - **Backgrounds** for your main photo, and a watermark for the copy you keep.
 - **Backs up your listings** so you can search them and list them again.
-- **Light and dark mode.**
+- **Shows you around** with a two-minute demo the first time you open it.
+- **Light and dark mode**, in English, Spanish, Portuguese or French.
 
 Selling on HipStamp is coming soon.
 
@@ -34,7 +36,7 @@ Selling on HipStamp is coming soon.
 | --- | --- |
 | ![A plate block being cropped from a photo](images/1-crop.png) | ![The stamp's Scott number, title and price](images/2-details.png) |
 | **My stamps** | **Sales** |
-| ![Every stamp, with where it is for sale](images/4-my-stamps.png) | ![Sales by month, with fees and what is left](images/5-sales.png) |
+| ![Every stamp, with where it is for sale](images/4-my-stamps.png) | ![Sales by month, with fees and net profit](images/5-sales.png) |
 | **Prices** | **Activity** |
 | ![Every stamp for sale, with its price on each marketplace](images/6-prices.png) | ![What was listed and ended each day](images/7-activity.png) |
 | **Notifications** | **Dark mode** |

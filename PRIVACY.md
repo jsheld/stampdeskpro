@@ -1,8 +1,8 @@
 # StampDesk privacy policy
 
-Last changed: December 27, 2026. StampDesk is made by Held Boys Philatelics.
+Last changed: December 29, 2026. StampDesk is made by Held Boys Philatelics.
 
-**StampDesk has no account of its own, no advertising and no usage tracking.** Your photos, drafts, sales records, history and backups are kept on your computer. We never receive them.
+**StampDesk has no account of its own, no advertising, and sends us nothing about how you use it.** Your photos, drafts, sales records, history and backups are kept on your computer. We never receive them.
 
 ## Marketplaces you connect
 
@@ -11,7 +11,7 @@ StampDesk talks to a marketplace only after you connect it. When you check, publ
 | | eBay | Shop (Shopify) |
 |---|---|---|
 | **How you connect** | You sign in on eBay’s own page. StampDesk never sees your eBay password. You also enter the keys of your own eBay developer account. | You create an app in your own Shopify account, then enter its Client ID and Client secret. StampDesk never asks for your Shopify password. |
-| **What StampDesk reads** | Your listings, selling policies and orders, and the sender, subject, item and time of messages you receive. It does not read what the messages say. | Your store’s name, currency, locations, sales channels, products and stock. It does not ask Shopify for permission to read your orders or customers. |
+| **What StampDesk reads** | Your listings, selling policies and orders, what your eBay shipping labels cost, how often your listings were shown and opened each day, and the sender, subject, item and time of messages you receive. It does not read what the messages say. | Your store’s name, currency, locations, sales channels, products and stock. It does not ask Shopify for permission to read your orders or customers. |
 | **What it sends** | Listings, photos, price changes, and offers to buyers that you choose to send. | Products, photos, prices and stock. |
 | **What it keeps secret** | Your Cert ID and the sign-in keys eBay gives StampDesk. | Your Client secret. The temporary access key Shopify gives StampDesk is not saved. |
 
@@ -41,11 +41,13 @@ These services can see your internet address, as any website can.
 
 ## Your buyers
 
-eBay’s answers about your orders include buyers’ names and addresses. StampDesk uses only the name, to show it on the packing list, and does not save either. It saves what sold, when, the price, the fees and the order number. For messages, it saves the sender’s eBay name, the subject or item, the time and a link, so that they can be listed in Notifications.
+eBay’s answers about your orders include buyers’ names and addresses. StampDesk does not show or save them. It saves what sold, when, the price, the fees and the order number. For messages, it saves the sender’s eBay name, the subject or item, the time and a link, so that they can be listed in Notifications.
 
 ## What is kept on your computer
 
 Drafts, crops, listing history, sales, notifications, backups with their photos, your settings and your license. To help find problems, StampDesk also keeps a limited log of its listing requests to eBay. Sign-in keys are left out of it, and it is never sent to us.
+
+StampDesk also counts which of its features you use, and notes the problems it runs into. This holds no titles, names, prices or photos. You can see and clear it under Help. It leaves your computer only if you copy the report and send or post it yourself.
 
 ## Buying StampDesk PRO
 
