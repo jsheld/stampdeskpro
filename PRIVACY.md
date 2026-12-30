@@ -1,6 +1,6 @@
 # StampDesk privacy policy
 
-Last changed: December 29, 2026. StampDesk is made by Held Boys Philatelics.
+Last changed: December 30, 2026. StampDesk is made by Held Boys Philatelics.
 
 **StampDesk has no account of its own, no advertising, and sends us nothing about how you use it.** Your photos, drafts, sales records, history and backups are kept on your computer. We never receive them.
 
@@ -29,6 +29,15 @@ The Marketing page is optional. Nothing is sent to Google or Bing until you conn
 - **Bing.** You enter your own Bing Webmaster Tools key. StampDesk reads your searches, clicks, sitemaps and what Bing has visited. It sends a sitemap or page addresses only when you ask it to.
 
 The Google sign-in, its Client secret and the Bing key are encrypted by Windows and stay on your computer. The figures are saved there too. StampDesk uses this information only to show you the Marketing page and make the changes you ask for. It is never sent to us or anyone else, sold, or used for advertising. See the privacy policies of [Google](https://policies.google.com/privacy) and [Microsoft](https://privacy.microsoft.com/privacystatement).
+
+## Your phone, if you connect it
+
+**From your phone** is off until you turn it on. Your phone then sends photos straight to your computer over your own network, not over the internet, and we never receive them.
+
+- A phone is let in by a code that works once. It can add photos and look up your stamps: the title, photo, price, where a stamp is for sale and where you keep it. It does not see your sales, your buyers or your accounts.
+- StampDesk accepts phones only from addresses inside a home or office network, and keeps the name of each phone and when it was connected.
+- **The page in your phone's browser** is not encrypted on the way, so use it on a network you trust. **StampDesk Camera**, our iPhone app, is encrypted. It has [its own privacy policy](PRIVACY-iPhone.md).
+- The photos are kept in the **Phone photos** folder on your computer. **Disconnect all** and **Turn off** are in the same window.
 
 ## Other services
 

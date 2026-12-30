@@ -1,6 +1,6 @@
 <img src="images/icon.png" alt="" width="80">
 
-# StampDesk
+# StampDesk™
 
 **Turn photos of your stamps into eBay and Shopify listings.**
 
@@ -15,6 +15,7 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 ## What it does
 
 - **Crops and straightens** many photos at once. Your original photos are never changed.
+- **Takes photos from your phone** over your own Wi-Fi. Scan a code, and they appear under New listings. StampDesk Camera, our free iPhone app, is coming soon to the App Store.
 - **Identifies stamps for you** from their words and picture. If it cannot, you find the stamp by Scott number or name. You confirm each match.
 - **Writes the listing**: title, description, lot number and item details, ready for you to review.
 - **Edits many listings together** when you have several of the same stamp.
@@ -24,10 +25,11 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 - **Shows your sales** by month and day, with fees and your net profit, and what sells best.
 - **Shows how often your eBay listings were seen** and opened, and where people came from.
 - **Tells you** when something sells, ends or is listed, or an eBay buyer writes to you.
+- **Takes a stamp off sale everywhere:** when its listing on eBay or Shop ends, the other one ends too.
 - **Shows how your store does** on Google and Bing, if you connect them.
 - **Backgrounds** for your main photo, and a watermark for the copy you keep.
 - **Backs up your listings** so you can search them and list them again.
-- **Shows you around** with a two-minute demo the first time you open it.
+- **Shows you around** with a short demo the first time you open it.
 - **Light and dark mode**, in English, Spanish, Portuguese or French.
 
 Selling on HipStamp is coming soon.
@@ -72,6 +74,7 @@ The trial includes every feature for 7 days, starting the first time you open St
 - Your drafts, history and backups stay on your computer.
 - Logins are encrypted by Windows for your account.
 - Listing photos go to eBay or your Shopify store when you check or publish.
+- Photos from your phone go straight to your computer over your own network, not over the internet.
 - To identify a stamp, StampDesk sends search words or a Scott number to Mystic Stamp Company’s catalogue. It does not send your photo.
 - Google and Bing are contacted only if you connect them on the Marketing page. More in the [privacy policy](PRIVACY.md).
 - Once a day StampDesk asks GitHub for its latest version number. Nothing about you or your stamps is sent, and you can turn this off under About.
