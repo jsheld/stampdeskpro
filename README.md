@@ -8,7 +8,11 @@ StampDesk is a Windows program for stamp sellers, by Held Boys Philatelics. Add 
 
 ### [⬇ Download StampDesk for Windows](https://github.com/jsheld/stampdeskpro/releases/latest/download/StampDesk-Setup.exe)
 
-Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
+Free 7-day trial. Windows 10 or 11, 64-bit. About 50 MB.
+
+### [▶ Watch the two-minute demo](https://github.com/jsheld/stampdeskpro/releases/download/v2026.12.24/StampDesk-Demo.mp4)
+
+[![Five stamps above the words StampDesk PRO, Photo in, Listing out](images/demo.png)](https://github.com/jsheld/stampdeskpro/releases/download/v2026.12.24/StampDesk-Demo.mp4)
 
 ![Eight stamps checked and ready to publish on eBay](images/3-publish.png)
 
@@ -29,7 +33,7 @@ Free 7-day trial. Windows 10 or 11, 64-bit. About 47 MB.
 - **Shows how your store does** on Google and Bing, if you connect them.
 - **Backgrounds** for your main photo, and a watermark for the copy you keep.
 - **Backs up your listings** so you can search them and list them again.
-- **Shows you around** with a short demo the first time you open it.
+- **Shows you around** with a short demo, with music, the first time you open it.
 - **Light and dark mode**, in English, Spanish, Portuguese or French.
 
 Selling on HipStamp is coming soon.
@@ -75,7 +79,7 @@ The trial includes every feature for 7 days, starting the first time you open St
 - Logins are encrypted by Windows for your account.
 - Listing photos go to eBay or your Shopify store when you check or publish.
 - Photos from your phone go straight to your computer over your own network, not over the internet.
-- To identify a stamp, StampDesk sends search words or a Scott number to Mystic Stamp Company’s catalogue. It does not send your photo.
+- To identify a stamp, StampDesk sends search words or a Scott number to the lookup websites in your Settings. Your photo is sent only if you turn on Google Vision with your own key, and then only to Google.
 - Google and Bing are contacted only if you connect them on the Marketing page. More in the [privacy policy](PRIVACY.md).
 - Once a day StampDesk asks GitHub for its latest version number. Nothing about you or your stamps is sent, and you can turn this off under About.
 

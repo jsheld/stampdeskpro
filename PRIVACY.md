@@ -1,6 +1,6 @@
 # StampDesk privacy policy
 
-Last changed: December 30, 2026. StampDesk is made by Held Boys Philatelics.
+Last changed: January 2, 2027. StampDesk is made by Held Boys Philatelics.
 
 **StampDesk has no account of its own, no advertising, and sends us nothing about how you use it.** Your photos, drafts, sales records, history and backups are kept on your computer. We never receive them.
 
@@ -39,9 +39,19 @@ The Google sign-in, its Client secret and the Bing key are encrypted by Windows 
 - **The page in your phone's browser** is not encrypted on the way, so use it on a network you trust. **StampDesk Camera**, our iPhone app, is encrypted. It has [its own privacy policy](PRIVACY-iPhone.md).
 - The photos are kept in the **Phone photos** folder on your computer. **Disconnect all** and **Turn off** are in the same window.
 
+## Google Vision, if you turn it on
+
+Google Vision is off until you enter your own Google key in Settings, under **Stamp information**.
+
+- **What is sent:** while it is on, StampDesk sends the cropped photo of each stamp it identifies to Google. Google answers with web pages that show the same picture. Your name, your accounts, your prices and your listings are not sent.
+- **What happens next:** StampDesk may open some of those web pages to read the stamp’s details.
+- **What is kept:** your key is encrypted by Windows and stays on your computer. StampDesk also keeps a count of the photos sent this month.
+- **How Google handles the photos:** under [its privacy policy](https://policies.google.com/privacy) and the terms of your own Google Cloud account.
+- **To stop:** choose **Turn off** in the same place. That deletes the key from your computer, and no more photos are sent to Google.
+
 ## Other services
 
-- **Mystic Stamp Company’s catalogue, and Searchspring, the company that runs its search.** To identify a stamp, StampDesk sends search words or a Scott number. The words are read from your photo on your computer. The photo itself is not sent.
+- **The lookup websites in your Settings.** To identify a stamp, StampDesk sends search words or a Scott number to the websites on your list. The words are read from your photo on your computer, or come from Google’s answer if you use Google Vision. The photo itself is not sent to these websites. You can add websites and remove any of them. Mystic Stamp Company is on the list at first. Its search is run by another company, Searchspring, which receives the same words.
 - **GitHub.** The version from our download page asks once a day for the latest version number. Nothing about you or your stamps is sent, and you can turn this off. The Microsoft Store version does not do this.
 - **Microsoft Copilot.** StampDesk can make a text about your sales and open Copilot. It shows you the text first and sends nothing itself. Copilot gets it only if you paste it there.
 - **PayPal or the Microsoft Store**, for buying StampDesk PRO. See below.
@@ -68,7 +78,7 @@ StampDesk never sees your card or bank details.
 
 ## Your choices
 
-- **Disconnect:** choose **Disconnect** for a marketplace in Settings, or for Google or Bing on the Marketing page. The saved login is deleted from your computer.
+- **Disconnect:** choose **Disconnect** for a marketplace in Settings, or for Google or Bing on the Marketing page. The saved login is deleted from your computer. For Google Vision, choose **Turn off** in Settings, under **Stamp information**.
 - **To stop access completely:** remove StampDesk’s access in your eBay account settings, or uninstall the app you made in Shopify.
 - **Your files:** removing StampDesk leaves your drafts, history and backups, so that you do not lose your work by accident. To delete them, delete StampDesk’s data and backup folders.
 
